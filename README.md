@@ -1,2 +1,2 @@
 # SalesForce-Learning
-This repo is for learning Salesfroce only.
+This repo is for learning Salesforce only.
